@@ -1,5 +1,7 @@
 # Pathfinding Visualizer
 
+Demo Link :  https://algopath-visualizer.vercel.app/
+
 A modern rebuild of the original Pathfinding Visualizer using React 19,
 TypeScript, Vite, and Tailwind CSS. The familiar workflow remains intact: choose
 an algorithm, draw walls or generate a maze, press **Visualize**, and watch the
